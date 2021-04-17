@@ -51,3 +51,7 @@ Expo is a framework for developing cross-platform mobile applications. Expo can 
 You will also want to download the Expo Go app so you can run development versions of the app on your phone. Expo Go is available on the Android Play store and iOS App Store.
 
 For more information, [see the Expo docs](https://docs.expo.io/get-started/installation/).
+
+***
+
+As an extra note: Several team members had some difficulties when they first tried to get the application running. This is one Stack Overflow link that helped a few team members out ([npm install error](https://stackoverflow.com/questions/45853530/npm-install-error-not-foundram-files-nodejs-npm-3-mnt-c-program-files-nodejs)). Essentially, they had to uninstall and re install node.
