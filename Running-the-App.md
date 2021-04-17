@@ -7,7 +7,7 @@ If you don't already have it, the first step is to download the Expo Client app 
 
 ![](https://miro.medium.com/max/2692/1*0hyTqJ_7z9rvXE9qFdcAEg.png)
 
-Next, on your computer you'll want to open the command line or a terminal and navigate to where you cloned your repository. Then cd into the frontend_2/ folder. 
+Next, on your computer you'll want to open the command line or a terminal and navigate to where you cloned the repository. Then cd into the frontend_2/ folder. 
 
 `cd Fall2020-Group09/frontend_2/`
 
@@ -18,6 +18,8 @@ A QR Code should appear in the terminal for you to scan with your device. Additi
 * IOS Users: Open the camera app on your device, scan the QR Code and click the Expo Go popup to open the application
 
 ### Trouble Shooting
+Make sure you installed [Node.js](https://github.com/ucfcs/Fall2020-Group09/wiki/Getting-Started#installing-nodejs) and [Expo](https://github.com/ucfcs/Fall2020-Group09/wiki/Getting-Started#installing-expo) as mentioned in [Getting Started](https://github.com/ucfcs/Fall2020-Group09/wiki/Getting-Started).
+
 If you're having issues loading the application, make sure that both the computer and device your trying to load the app on are on the same (wifi) network. 
 
 You can also try changing the connection type on the web browser that opened from LAN to Tunnel or Local.
