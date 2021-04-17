@@ -1,0 +1,30 @@
+# Running the App
+
+## With Expo
+Expo has allowed us to run the application on several different device types. Expo is a framework that allows us to build our project is such a way that we can create a cross platform application. 
+
+If you don't already have it, the first step is to download the Expo Client app on your phone from the Google Play Store, or download Expo Go from the Apple Store. The app should look something like this:
+
+![](https://miro.medium.com/max/2692/1*0hyTqJ_7z9rvXE9qFdcAEg.png)
+
+Next, on your computer you'll want to open the command line or a terminal and navigate to where you cloned your repository. Then cd into the frontend_2/ folder. 
+
+`cd Fall2020-Group09/frontend_2/`
+
+From here you can start expo using the command `npm start` or `expo start` (whichever you prefer). 
+
+A QR Code should appear in the terminal for you to scan with your device. Additionally, a new window in your browser should also open with the same QR Code to scan. (These two QR Codes are equivalent to each other, so it shouldn't matter which one you choose)
+* Android Users: Open the Expo Client app to scan the QR Code
+* IOS Users: Open the camera app on your device, scan the QR Code and click the Expo Go popup to open the application
+
+### Trouble Shooting
+If you're having issues loading the application, make sure that both the computer and device your trying to load the app on are on the same (wifi) network. 
+
+You can also try changing the connection type on the web browser that opened from LAN to Tunnel or Local.
+
+![](https://aws1.discourse-cdn.com/business5/uploads/expo/optimized/2X/a/acd47a86e9492d41d234818525353360582326dd_2_518x500.png)
+
+Occasionally when the application loads or refreshes on your device a bottom bar is loaded that won't disappear and blocks the tab navigation. This is something that the Expo App does, to fix this exit out of the app on your device and reopen it. 
+
+### Exit
+To stop running Expo on your terminal (command line) press `CTRL + C` on your keyboard and it should end. 
