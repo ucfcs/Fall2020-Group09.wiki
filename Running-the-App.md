@@ -3,17 +3,19 @@
 ## With Expo
 Expo has allowed us to run the application on several different device types. Expo is a framework that allows us to build our project is such a way that we can create a cross platform application. 
 
-If you don't already have it, the first step is to download the Expo Client app on your phone from the Google Play Store, or download Expo Go from the Apple Store. The app should look something like this:
+1. If you don't already have it, download the Expo Client app on your phone from the Google Play Store, or download Expo Go from the Apple Store. The app should look something like this:
 
 ![](https://miro.medium.com/max/2692/1*0hyTqJ_7z9rvXE9qFdcAEg.png)
 
-Next, on your computer you'll want to open the command line or a terminal and navigate to where you cloned the repository. Then cd into the frontend_2/ folder. 
+2. Open the command line or a terminal on your computer and navigate to where you cloned the repository. Then navigate into the /frontend_2 folder:
 
 `cd Fall2020-Group09/frontend_2/`
 
-From here you can start expo using the command `npm start` or `expo start` (whichever you prefer). 
+3. Make sure you have all the necessary dependencies installed by typing `npm install`. npm will automatically look for and download any missing packages.
 
-A QR Code should appear in the terminal for you to scan with your device. Additionally, a new window in your browser should also open with the same QR Code to scan. (These two QR Codes are equivalent to each other, so it shouldn't matter which one you choose)
+4. From here, you can start expo using the command `npm start` or `expo start` (whichever you prefer). 
+
+5. A QR Code should appear in the terminal for you to scan with your device. Additionally, a new window in your browser should also open with the same QR Code to scan. (These two QR Codes are equivalent to each other, so it shouldn't matter which one you choose)
 * Android Users: Open the Expo Client app to scan the QR Code
 * IOS Users: Open the camera app on your device, scan the QR Code and click the Expo Go popup to open the application
 
