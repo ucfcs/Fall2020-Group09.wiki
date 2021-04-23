@@ -3,19 +3,17 @@ Expo has allowed us to run the application on several different device types. Ex
 
 1. If you don't already have it, download the Expo Client app on your phone from the Google Play Store, or download Expo Go from the Apple Store. The app should look something like this:
 
-![](https://miro.medium.com/max/2692/1*0hyTqJ_7z9rvXE9qFdcAEg.png)
+![](https://miro.medium.com/max/1182/1*RbCYA0c27SF8sB3piKil_g.png)
 
-2. Open the command line or a terminal on your computer and navigate to where you cloned the repository. Then navigate into the /frontend_2 folder:
-
-`cd Fall2020-Group09/frontend_2/`
+2. Open the command line or a terminal on your computer and navigate to where you cloned the repository. Then navigate into the /frontend_2 folder: `cd Fall2020-Group09/frontend_2/`
 
 3. Make sure you have all the necessary dependencies installed by typing `npm install`. npm will automatically look for and download any missing packages.
 
 4. From here, you can start expo using the command `npm start` or `expo start` (whichever you prefer). 
 
 5. A QR Code should appear in the terminal for you to scan with your device. Additionally, a new window in your browser should also open with the same QR Code to scan. (These two QR Codes are equivalent to each other, so it shouldn't matter which one you choose)
-* Android Users: Open the Expo Client app to scan the QR Code
-* IOS Users: Open the camera app on your device, scan the QR Code and click the Expo Go popup to open the application
+> * Android Users: Open the Expo Client app to scan the QR Code
+> * IOS Users: Open the camera app on your device, scan the QR Code and click the Expo Go popup to open the application
 
 ### Trouble Shooting
 Make sure you installed [Node.js](https://github.com/ucfcs/Fall2020-Group09/wiki/Getting-Started#installing-nodejs) and [Expo](https://github.com/ucfcs/Fall2020-Group09/wiki/Getting-Started#installing-expo) as mentioned in [Getting Started](https://github.com/ucfcs/Fall2020-Group09/wiki/Getting-Started).
