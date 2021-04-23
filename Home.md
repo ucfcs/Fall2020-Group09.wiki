@@ -10,9 +10,9 @@ Welcome to the 2+ Community: Measuring Place wiki! This wiki is designed to help
   * [With Expo](https://github.com/ucfcs/Fall2020-Group09/wiki/Running-the-App#with-expo) 
   * [Building an APK](https://github.com/ucfcs/Fall2020-Group09/wiki/Running-the-App#building-an-apk)
   * Installing the APK
-* Running the Server
+* [Running the Server](https://github.com/ucfcs/Fall2020-Group09/wiki/Running-the-Server)
   * Locally
-  * Heroku
+  * [Heroku](https://github.com/ucfcs/Fall2020-Group09/wiki/Running-the-Server#heroku)
 * App Structure
 * Back End API
 * Database Structure
