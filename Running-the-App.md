@@ -32,3 +32,16 @@ Occasionally when the application loads or refreshes on your device a bottom bar
 
 ### Exit
 To stop running Expo on your terminal (command line) press `CTRL + C` on your keyboard and it should end. 
+
+## Building an APK
+An APK file, similar to an exe file on Windows, is a standalone version of the application that can be run on an Android device. Navigate to the front end folder:
+
+`cd frontend_2`
+
+Then run
+
+`expo build:android`
+
+Select “apk” and press enter. If asked to upload a keystore, select “Let Expo handle the process”. Expo should begin building an APK file and provide a download link when the process is finished.
+ 
+For more information, see [https://docs.expo.io/distribution/building-standalone-apps/ ](https://docs.expo.io/distribution/building-standalone-apps/ )
