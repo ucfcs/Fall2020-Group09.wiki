@@ -6,7 +6,7 @@
 ### Set up
 Connecting your local repository to heroku
 1. Install the heroku cli [https://devcenter.heroku.com/articles/heroku-cli#download-and-install](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
-2. cd into the root folder Fall2020-Group09 and login using the measuringplacesd Gmail account `heroku login`
+2. cd into the root folder Fall2020-Group09 and login `heroku login`
 3. Connect the heroku project as a remote repository `heroku git:remote -a measuringplacesd`
 
 Now your computer can push to the heroku app
