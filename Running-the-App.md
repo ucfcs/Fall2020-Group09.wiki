@@ -1,6 +1,4 @@
-# Running the App
-
-## With Expo
+# With Expo
 Expo has allowed us to run the application on several different device types. Expo is a framework that allows us to build our project is such a way that we can create a cross platform application. 
 
 1. If you don't already have it, download the Expo Client app on your phone from the Google Play Store, or download Expo Go from the Apple Store. The app should look something like this:
@@ -33,7 +31,7 @@ Occasionally when the application loads or refreshes on your device a bottom bar
 ### Exit
 To stop running Expo on your terminal (command line) press `CTRL + C` on your keyboard and it should end. 
 
-## Building an APK
+# Building an APK
 An APK file, similar to an exe file on Windows, is a standalone version of the application that can be run on an Android device. Navigate to the front end folder:
 
 `cd frontend_2`
